@@ -1,0 +1,60 @@
+.job-card {
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  width: 320px;
+  background-color: #fff;
+
+  /* Stack items vertically, starting from the top */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* align content to the left */
+  justify-content: flex-start; /* align content to the top */
+  gap: 16px;
+
+  /* Subtle shadow for depth */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.job-role {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #222;
+  text-align: center; /* no more center stage */
+  flex-shrink: 0;
+}
+
+.job-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%; /* ensures proper spacing */
+}
+
+.company-name {
+  font-size: 1rem;
+  color: #555;
+  flex: 1;
+}
+
+.company-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.job-link {
+  text-decoration: none;
+  font-weight: bold;
+  color: #007bff;
+  border: 1px solid #007bff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out;
+}
+
+.job-link:hover {
+  background-color: #007bff;
+  color: #fff;
+}
