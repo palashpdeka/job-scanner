@@ -1,16 +1,25 @@
 import './../css/JobCard.css';
 
-function JobCard({ jobRole, companyName, companyLogo, jobLink }) {
+function JobCard({ job }) {
   return (
     <div className="job-card">
-      <div className="job-role">{jobRole}</div>
+      <div className="job-role">{job.jobRole}</div>
 
       <div className="job-row">
-        <span className="company-name">{companyName}</span>
-        <img src={companyLogo} alt={`${companyName} logo`} className="company-logo" />
+        <span className="company-name">{job.companyName}</span>
+        <img
+          src={job.companyLogo}
+          alt={`${job.companyName} logo`}
+          className="company-logo"
+        />
       </div>
 
-      <a href={jobLink} target="_blank" rel="noopener noreferrer" className="job-link">
+      <a
+        href={job.jobLink}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="job-link"
+      >
         View Job
       </a>
     </div>

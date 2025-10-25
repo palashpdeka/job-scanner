@@ -1,91 +1,21 @@
 import JobCard from './../jsx/JobCard';
+import JobCardModel from './../../model/JobCardModel';
 
-const jobs = [
-  {
-    jobRole: 'Frontend Developer',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/frontend-developer'
-  },
-  {
-    jobRole: 'Backend Developer',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/backend-developer'
-  },
-  {
-    jobRole: 'UI Designer',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/ui-designer'
-  },
-  {
-    jobRole: 'Data Analyst',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/data-analyst'
-  },
-  {
-    jobRole: 'DevOps Engineer',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/devops-engineer'
-  },
-  {
-    jobRole: 'Project Manager',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/project-manager'
-  },
-  {
-    jobRole: 'Frontend Developer',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/frontend-developer'
-  },
-  {
-    jobRole: 'Backend Developer',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/backend-developer'
-  },
-  {
-    jobRole: 'UI Designer',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/ui-designer'
-  },
-  {
-    jobRole: 'Data Analyst',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/data-analyst'
-  },
-  {
-    jobRole: 'DevOps Engineer',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/devops-engineer'
-  },
-  {
-    jobRole: 'Project Manager',
-    companyName: 'Techify Labs',
-    companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg',
-    jobLink: 'https://example.com/job/project-manager'
-  }
-];
+const jobModel = new JobCardModel(
+  "Software Engineer",
+  "CodeFoundry",
+  "https://i.etsystatic.com/40317824/r/il/339134/4827441773/il_570xN.4827441773_887m.jpg",
+  "https://example.com/job/software-engineer"
+);
+
+const jobs = Array(19).fill(jobModel);
 
 function JobCardPreview() {
   return jobs.map((job, index) => (
-    <JobCard
-      key={index}
-      jobRole={job.jobRole}
-      companyName={job.companyName}
-      companyLogo={job.companyLogo}
-      jobLink={job.jobLink}
-    />
-  ));
-}
+        <JobCard key={index} job={job} />
+ ))}
+
 
 export default JobCardPreview;
+
 
