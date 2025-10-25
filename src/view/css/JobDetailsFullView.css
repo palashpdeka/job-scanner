@@ -1,0 +1,103 @@
+.job-details-full-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  padding: 40px;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+.job-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.company-logo-large {
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+  object-fit: contain;
+  background: white;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.company-info h1.job-role {
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.company-info h2.company-name {
+  font-size: 1.5rem;
+  margin: 5px 0;
+  color: #4b5563;
+}
+
+.job-id {
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.job-body h3 {
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+  color: #111827;
+}
+
+.job-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.job-details p {
+  margin: 8px 0;
+  font-size: 1.05rem;
+}
+
+.job-footer {
+  margin-top: auto;
+  text-align: center;
+}
+
+.apply-link {
+  background-color: #2563eb;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: 0.3s ease;
+}
+
+.apply-link:hover {
+  background-color: #1d4ed8;
+  transform: scale(1.03);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .job-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .company-logo-large {
+    width: 90px;
+    height: 90px;
+  }
+
+  .company-info h1.job-role {
+    font-size: 2rem;
+  }
+
+  .job-description {
+    font-size: 1rem;
+  }
+}

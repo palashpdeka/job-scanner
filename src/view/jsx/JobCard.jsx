@@ -1,4 +1,3 @@
-import React from 'react';
 import './../css/JobCard.css';
 
 function JobCard({ jobRole, companyName, companyLogo, jobLink }) {
